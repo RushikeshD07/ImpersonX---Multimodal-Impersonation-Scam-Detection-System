@@ -1,8 +1,3 @@
-"""
-Model 5 — Call Recording & Voice Scam (Vishing) Fraud Analyzer
-Uses Gemini Multimodal Audio (AUDIO_ANALYZER_API_KEY) with robust intelligent heuristic fallback.
-Analyzes voice recordings for phone scams, vishing, digital arrest, authority impersonation, and coercive payment demands.
-"""
 import json
 import re
 import sys

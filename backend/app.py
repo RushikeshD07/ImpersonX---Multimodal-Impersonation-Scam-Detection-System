@@ -1,7 +1,3 @@
-"""
-FraudShield — Flask API Backend
-React (Vite) handles the frontend; Flask exposes /api/* endpoints only.
-"""
 import os
 import json
 import uuid
